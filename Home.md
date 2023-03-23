@@ -1,3 +1,3 @@
 [[Running locally]]
 
-[[Running Chiriboga in a Docker container]]
+[[Running in a Docker container]]
